@@ -1,0 +1,11 @@
+[project]
+name = "week-6-deep-nn-mnist"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib",
+    "torch",
+    "torchvision",
+]
